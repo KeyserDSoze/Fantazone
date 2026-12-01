@@ -1879,8 +1879,8 @@
             "abbreviation": "ata"
           },
           "date": "2026-11-30T17:30:00.000Z",
-          "homeGoals": null,
-          "awayGoals": null,
+          "homeGoals": 1,
+          "awayGoals": 2,
           "delayed": false
         },
         {
@@ -1893,8 +1893,8 @@
             "abbreviation": "mil"
           },
           "date": "2026-11-30T19:45:00.000Z",
-          "homeGoals": null,
-          "awayGoals": null,
+          "homeGoals": 0,
+          "awayGoals": 1,
           "delayed": false
         }
       ]
